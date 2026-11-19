@@ -1,6 +1,6 @@
 {
   "name": "plant-health-intelligence",
-  "main": "server.ts",
+  "main": "backend/server.ts",
   "compatibility_date": "2026-08-04",
   "compatibility_flags": ["nodejs_compat"],
   "assets": {
