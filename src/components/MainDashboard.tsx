@@ -65,7 +65,7 @@ export default function HomePage() {
       // Append the optional descriptive string context block
       formData.append("description", userDescription);
 
-      const response = await fetch("http://localhost:5000/api/analyze", {
+      const response = await fetch("/api/analyze", {
         method: "POST",
         body: formData,
       });
