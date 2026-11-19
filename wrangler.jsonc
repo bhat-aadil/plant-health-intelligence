@@ -1,5 +1,5 @@
 {
-  "name": "my-react-express-app",
+  "name": "plant-health-intelligence",
   "main": "server.ts",
   "compatibility_date": "2026-08-04",
   "compatibility_flags": ["nodejs_compat"],
