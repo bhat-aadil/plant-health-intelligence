@@ -1,5 +1,5 @@
 import type { Dispatch, SetStateAction } from "react";
-import {UploadCloud, Camera } from "lucide-react";
+import {UploadCloud } from "lucide-react";
 import Preview from "./Preview";
 type FormProps = {
   previewUrls: string[];

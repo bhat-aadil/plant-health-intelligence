@@ -24,7 +24,6 @@ dist-ssr
 *.sw?
 
 # Custom ignored files
-src/lib/
 .env 
 
  

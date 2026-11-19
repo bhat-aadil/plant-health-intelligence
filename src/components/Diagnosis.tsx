@@ -11,8 +11,6 @@ import {
   Bug,
   Activity,
   AlertTriangle,
-  Virus,
-  Waypoints,
   Wind,
 } from "lucide-react";
 
