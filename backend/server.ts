@@ -1,3 +1,4 @@
+import { httpServerHandler } from "cloudflare:node";
 import express from 'express';
 import type { Request, Response } from 'express';
 import cors from 'cors';
@@ -205,4 +206,4 @@ app.post('/api/analyze', upload.array('images', 5), async (req: Request, res: Re
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`Secure FlanZen AI proxy server executing on port ${PORT}`));
 
- 
+export default httpServerHandler({ port: 5000 });
