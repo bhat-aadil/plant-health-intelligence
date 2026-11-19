@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+  }
+
+  #diagnostic-report-card {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  #diagnostic-report-card section {
+    break-inside: avoid;
+  }
+}
+
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modal-in 250ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-in {
+    animation: none;
+  }
+}
+
+
+

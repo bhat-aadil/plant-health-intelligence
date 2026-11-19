@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+ <linearGradient id="upper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#40ca4d"/><stop offset=".5" stop-color="#07995b"/><stop offset="1" stop-color="#00734d"/></linearGradient>
+ <linearGradient id="stem" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#009b58"/><stop offset="1" stop-color="#006b49"/></linearGradient>
+ <linearGradient id="leaf" x1="0" y1=".15" x2="1" y2=".8"><stop offset="0" stop-color="#00b957"/><stop offset=".48" stop-color="#4bd51e"/><stop offset="1" stop-color="#c6ed00"/></linearGradient>
+ <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#006b49"/><stop offset="1" stop-color="#008e52"/></linearGradient>
+</defs>
+<!-- F stem -->
+<path d="M82 438 V126 C82 68 125 28 184 28 H390 C419 28 432 53 419 80 C407 105 388 117 359 117 H231 C164 117 119 151 82 220 V438 C82 463 97 477 122 477 H151 C202 477 229 447 229 398 V350 C229 320 210 300 180 300 H162 V220 C183 183 211 158 247 142 C178 147 119 177 82 220 Z" fill="url(#upper)"/>
+<!-- dark curved inner fold on the letter -->
+<path d="M82 220 C119 151 164 117 231 117 H359 C388 117 407 105 419 80 C409 111 386 130 353 130 H237 C168 130 119 162 82 239 Z" fill="#006d49" opacity=".72"/>
+<!-- leaf lower stroke: deliberately separated from the top bar by a clear open negative-space gap -->
+<path d="M82 454 C91 365 135 294 210 254 C278 218 348 229 414 207 C433 201 448 191 463 174 C459 254 423 313 361 345 C304 374 238 367 180 393 C135 413 103 438 82 454 Z" fill="url(#leaf)"/>
+<!-- leaf fold -->
+<path d="M82 454 C105 404 143 371 196 354 C254 335 315 343 361 345 C304 374 238 367 180 393 C135 413 103 438 82 454 Z" fill="url(#fold)" opacity=".5"/>
+<!-- pale vein -->
+<path d="M145 365 C205 320 281 290 370 258 C309 298 229 324 145 365 Z" fill="#efffe9"/>
+</svg>
