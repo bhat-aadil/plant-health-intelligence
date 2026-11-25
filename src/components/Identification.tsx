@@ -2,6 +2,7 @@ import type { ComprehensiveReport } from "../types/types";
 
 type Report = {
   report: ComprehensiveReport;
+  url:string
 };
 
 import {
@@ -14,7 +15,7 @@ import {
   TreePine,
 } from "lucide-react";
 
-export default function Identification({ report }: Report) {
+export default function Identification({ report,url }: Report) {
   const identification = report.identification;
 
   const details = [
@@ -66,6 +67,13 @@ export default function Identification({ report }: Report) {
           <p className="mt-1 text-sm leading-5 text-stone-500">
             Botanical identity and classification details
           </p>
+        </div>
+        <div  className="group relative h-28 overflow-hidden rounded-xl border border-stone-200 bg-stone-50 shadow-sm sm:h-32">
+           <img
+              src={url}
+              alt={`Specimen`}
+              className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-105"
+            />
         </div>
       </div>
 

@@ -1,5 +1,5 @@
 import type { Dispatch, SetStateAction } from "react";
-import {UploadCloud } from "lucide-react";
+import {UploadCloud, Camera, CloudCheck } from "lucide-react";
 import Preview from "./Preview";
 type FormProps = {
   previewUrls: string[];
@@ -32,7 +32,7 @@ export default function Form({
         <div className="flex flex-col items-center rounded-xl border-2 border-dashed border-[#B8CBB2] bg-[#F8FAF6] px-4 py-7 text-center transition-colors hover:border-[#77946E] hover:bg-[#F2F6EE] sm:rounded-2xl sm:px-8 sm:py-9">
           <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#E5EDE0] text-[#315B39] sm:h-14 sm:w-14">
             
-            <UploadCloud/>
+            <CloudCheck/>
           </div>
 
           <h2 className="text-base font-semibold tracking-tight text-[#173D2B] sm:text-lg">
@@ -44,16 +44,47 @@ export default function Form({
             plant parts for analysis
           </p>
 
-          <div className="mt-5 w-full max-w-md">
+         <div className="mt-5 w-full max-w-md block md:hidden">
+            <label
+              htmlFor="camera-input"
+              className="flex w-full cursor-pointer items-center justify-center gap-3 rounded-xl border border-[#DCE5D6] bg-[#E7EFE3] px-5 py-4 text-sm font-semibold text-[#315B39] shadow-sm transition hover:bg-[#DCE8D7] active:scale-95"
+            >
+              <Camera size={24} strokeWidth={1.8} />
+
+              <span>Capture</span>
+            </label>
+
             <input
+              id="camera-input"
               type="file"
               accept="image/*"
               capture="environment"
               multiple
               onChange={handleFileChange}
-              className="block w-full cursor-pointer rounded-xl border border-[#DCE5D6] bg-white text-sm text-stone-600 shadow-sm transition file:mr-3 file:cursor-pointer file:border-0 file:bg-[#E7EFE3] file:px-4 file:py-3 file:text-sm file:font-semibold file:text-[#315B39] hover:file:bg-[#DCE8D7] focus:outline-none focus:ring-2 focus:ring-[#77946E] focus:ring-offset-2"
+              className="hidden"
             />
           </div>
+
+          {/* Other */}
+          <div className="mt-5 w-full max-w-md">
+            <label
+              htmlFor="upload-input"
+              className="flex w-full cursor-pointer items-center justify-center gap-3 rounded-xl border border-[#DCE5D6] bg-[#E7EFE3] px-5 py-4 text-sm font-semibold text-[#315B39] shadow-sm transition hover:bg-[#DCE8D7] active:scale-95"
+            >
+              <UploadCloud size={24} strokeWidth={1.8} />
+
+              <span>Upload</span>
+            </label>
+            <input
+              id="upload-input"
+              type="file"
+              accept="image/*"
+              multiple
+              onChange={handleFileChange}
+              className="hidden" 
+            />
+          </div>
+
 
           <p className="mt-3 text-xs text-stone-400">
             For best results, use clear, well-lit images from multiple angles

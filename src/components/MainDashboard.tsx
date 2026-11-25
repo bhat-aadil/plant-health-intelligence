@@ -80,7 +80,6 @@ export default function HomePage() {
     } catch (err: any) {
       console.error(err);
       setErrorMessage(
-        err.message ||
           "An unresolved network disruption broke the analytical pipeline.",
       );
     } finally {
@@ -172,14 +171,14 @@ export default function HomePage() {
             (!report.isValidPlant || report.unclearOrInsufficient) ? (
             <RejectionController report={report} />
           ) : report ? (
-            <CompleteReport report={report} />
+            <CompleteReport report={report} url={previewUrls[0]}/>
           ) : (
             <ErrorCard errorMessage={errorMessage} />
           )}
         </ReportModal>
 
         {/* Three key benefits */}
-        <div className="mx-auto mt-10 grid grid-cols-1 justify-center max-w-3xl gap-5 sm:mt-12 sm:grid-cols-3 sm:gap-6">
+        <div className="mx-auto mt-10 grid justify-center max-w-3xl sm:mt-12 grid-cols-3 gap-6">
           <div className="flex items-center justify-center gap-3 sm:flex-col sm:text-center">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#E5EDE0] text-[#416A43]">
               <Sprout size={20} />
